@@ -96,6 +96,7 @@ h1, h2, h3 { font-family: 'Space Grotesk', system-ui, sans-serif; color: var(--f
 }
 .wordmark img { height: 40px; width: 40px; margin-right: 2px; }
 .wordmark-logic { color: var(--steel); }
+.site-nav .wordmark-logic { margin-left: -10px; } /* header logo reads APTUSLOGIC, no space */
 
 /* ---------- Nav ---------- */
 .site-nav {
