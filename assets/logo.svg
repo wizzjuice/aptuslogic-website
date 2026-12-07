@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="117 115 760 760">
+  <defs>
+    
+    <clipPath id="body-circle">
+      <circle cx="450" cy="520" r="325" />
+    </clipPath>
+  </defs>
+
+  
+  
+  <g clip-path="url(#body-circle)">
+    
+    <rect x="120" y="190" width="164" height="322" fill="#3B3D3E" />
+    
+    <rect x="284" y="190" width="138" height="322" fill="#307B9B" />
+    
+    <rect x="422" y="190" width="36" height="322" fill="#2A586B" />
+    
+    <rect x="493" y="190" width="95" height="322" fill="#EAEAE0" />
+  </g>
+
+  
+  <path d="M 588,180 C 588,150 615,132 645,142 C 775,195 862,320 875,460 C 878,490 856,512 828,512 L 588,512 Z" fill="#307B9B" />
+  
+  <circle cx="716" cy="382" r="59" fill="#FFFFFF" />
+  <circle cx="734" cy="382" r="24" fill="#307B9B" />
+  <circle cx="743" cy="375" r="7" fill="#FFFFFF" />
+
+  
+  <g clip-path="url(#body-circle)">
+    
+    <rect x="120" y="550" width="66" height="295" fill="#307B9B" />
+    <rect x="216" y="550" width="37" height="295" fill="#307B9B" />
+
+    
+    <path d="M 284,550 L 300,550 C 358,550 401,584 401,626 L 401,648 L 284,648 Z" fill="#3B3D3E" />
+
+    
+    <rect x="493" y="550" width="37" height="98" fill="#EAEAE0" />
+
+    
+    
+    <rect x="284" y="753" width="81" height="97" fill="#307B9B" />
+    
+    <rect x="365" y="753" width="36" height="97" fill="#3B3D3E" />
+    
+    <rect x="401" y="753" width="35" height="97" fill="#307B9B" />
+    
+    <rect x="466" y="753" width="37" height="97" fill="#EAEAE0" />
+    
+    <rect x="533" y="753" width="95" height="97" fill="#307B9B" />
+  </g>
+
+  
+  <path d="M 648,550 L 842,550 C 805,610 730,645 648,648 Z" fill="#EAEAE0" />
+
+  
+  
+  <rect x="284" y="678" width="249" height="45" fill="#3B3D3E" />
+  
+  <rect x="588" y="550" width="35" height="128" fill="#307B9B" />
+  
+  <path d="M 533,678 L 816,678 L 797,723 L 714,723 L 754,763 L 725,796 L 652,723 L 533,723 Z" fill="#307B9B" />
+  
+  <path d="M 653,678 L 686,678 C 698,693 698,709 686,723 L 667,738 L 653,723 Z" fill="#3B3D3E" />
+</svg>
