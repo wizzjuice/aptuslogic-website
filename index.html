@@ -273,16 +273,14 @@
 
     <div class="form-card">
       <!--
-        FORM HANDLING: submissions go to Netlify Forms (data-netlify, posted to "/").
-        If data-endpoint is emptied, submitting opens the visitor's email app instead,
-        pre-filled and addressed to data-email.
+        FORM HANDLING: to receive messages through a form service, set data-endpoint
+        to its URL (e.g. a Formspree form: https://formspree.io/f/xxxxxxx). While it
+        is empty, submitting opens the visitor's email app with the message filled in,
+        addressed to data-email.
       -->
       <form class="contact-form" id="contact-form" novalidate
-            name="contact" method="POST"
-            data-netlify="true" netlify-honeypot="_gotcha"
-            data-endpoint="/"
+            data-endpoint=""
             data-email="hello@aptuslogic.com.au">
-        <input type="hidden" name="form-name" value="contact">
         <div class="form-row">
           <div class="field">
             <label for="cf-name">Your name <span class="req" aria-hidden="true">*</span></label>

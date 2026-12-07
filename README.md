@@ -23,13 +23,15 @@ Then open http://localhost:8000
 
 ## Hosting
 
-Deployed on Netlify (site `aptuslogic`). To publish changes, run this from this folder:
-`npx netlify-cli deploy --prod --dir .`
+Hosted on GitHub Pages from the `main` branch. To publish changes, commit and push to `main`;
+the site updates within a minute or two. `CNAME` sets the custom domain, and `.nojekyll`
+makes GitHub serve the files as they are.
 
 ## Notes
 
-1. **Contact form.** Submissions go to Netlify Forms (form name `contact`). Set up email
-   notifications in the Netlify dashboard under Forms.
+1. **Contact form.** With `data-endpoint` empty, the form opens the visitor's email app with the
+   message filled in. To receive messages directly, create a free Formspree form and put its URL in
+   `data-endpoint` on `<form id="contact-form">` in `index.html`.
 2. **Domain.** The canonical URLs, Open Graph tags, `robots.txt` and `sitemap.xml` assume
    `https://aptuslogic.com.au`. Update them if your domain is different.
 3. **Privacy policy.** Review `privacy.html`.
