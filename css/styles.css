@@ -180,7 +180,7 @@ h1, h2, h3 { font-family: 'Space Grotesk', system-ui, sans-serif; color: var(--f
 /* ---------- Hero ---------- */
 .hero {
   position: relative; overflow: hidden;
-  padding: calc(var(--nav-h) + 96px) var(--gutter) 104px;
+  padding: calc(var(--nav-h) + 48px) var(--gutter) 104px;
 }
 .hero::before {
   /* subtle engineered grid */
@@ -369,7 +369,7 @@ h1, h2, h3 { font-family: 'Space Grotesk', system-ui, sans-serif; color: var(--f
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 600px) {
-  .hero { padding-top: calc(var(--nav-h) + 56px); padding-bottom: 72px; }
+  .hero { padding-top: calc(var(--nav-h) + 32px); padding-bottom: 72px; }
   .hero-facts { margin-top: 48px; }
   .section { padding-top: 72px; padding-bottom: 72px; }
   .card { padding: 26px; }
